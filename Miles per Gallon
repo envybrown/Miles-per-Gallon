@@ -1,0 +1,10 @@
+#include <iostream>
+using namespace std;
+int main ( )
+//This block will calculate miles per gallon. 
+{
+    int MilesDriven=375, GalofGasUsed=15;
+    int MPG=MilesDriven/GalofGasUsed;
+    cout << "The number of MPG the car gets is " << MPG << " miles.";
+    return 0;
+}
